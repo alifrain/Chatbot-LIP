@@ -1,7 +1,7 @@
 {
   "functions": {
     "api/chat.js": {
-      "includeFiles": "{knowledge.md,data/**}",
+      "includeFiles": "{knowledge.md,chunks.json,data/**}",
       "maxDuration": 30
     }
   }
