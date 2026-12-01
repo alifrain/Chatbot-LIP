@@ -10,15 +10,6 @@ knowledge.md    → MATERI yang dijawab bot (ganti isinya)
 vercel.json     → memastikan knowledge.md ikut ter-deploy
 ```
 
-## Deploy (±10 menit)
-1. **API key**: buka https://aistudio.google.com → *Get API key* → *Create API key* → salin.
-2. **GitHub**: buat repo baru, upload/push semua file di folder ini (tanpa file `.env`).
-3. **Vercel**: *Add New → Project* → import repo tadi → Framework Preset: **Other** → **Deploy**.
-4. **Isi API key**: di project Vercel → *Settings → Environment Variables* →
-   tambah `GEMINI_API_KEY` = key dari langkah 1 → Save.
-5. *Deployments* → titik tiga di deployment terakhir → **Redeploy** (supaya key terbaca).
-6. Buka URL `*.vercel.app` → coba bertanya.
-
 ## Mengganti materi
 Edit `knowledge.md` → commit & push → Vercel otomatis deploy ulang (±30 detik).
 Tips: tulis dalam bentuk FAQ atau poin-poin yang jelas; hapus bagian yang tidak boleh dijawab.
