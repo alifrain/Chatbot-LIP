@@ -1,0 +1,10 @@
+{
+  "name": "chatbot-materi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Chatbot tanya-jawab berbasis materi, Gemini API + Vercel",
+  "engines": {
+    "node": ">=18"
+  }
+}
