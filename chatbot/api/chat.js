@@ -4,6 +4,7 @@
 
 import { readFileSync } from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
 // ====== PENGATURAN (boleh diubah) ======
 const BOT_NAME = process.env.BOT_NAME || "KASUARI (Asisten LIP)";
@@ -101,21 +102,46 @@ function search(index, query, k = 8) {
 }
 
 
-function readData(file, fallback) {
-  try {
-    return readFileSync(path.join(process.cwd(), file), "utf8");
-  } catch {
-    return fallback;
+// Lokasi file dicari relatif terhadap file chat.js ini (bukan process.cwd()),
+// supaya tetap ketemu walaupun Vercel memakai "Root Directory" subfolder.
+const HERE = path.dirname(fileURLToPath(import.meta.url));
+const ROOTS = [path.join(HERE, ".."), process.cwd(), path.join(process.cwd(), "chatbot")];
+const loadLog = [];
+
+function readData(file) {
+  for (const root of ROOTS) {
+    try {
+      const text = readFileSync(path.join(root, file), "utf8");
+      loadLog.push(`${file}: ${path.join(root, file)}`);
+      return text;
+    } catch {}
   }
+  loadLog.push(`${file}: TIDAK DITEMUKAN`);
+  return null;
 }
 
 // Ringkasan inti (selalu dikirim) + potongan pasal (dicari per pertanyaan)
-const knowledge = readData("knowledge.md", "(Ringkasan belum tersedia.)").replace(/<!--[\s\S]*?-->/g, "");
+let knowledgeRaw = null;
+try {
+  knowledgeRaw = readFileSync(new URL("../knowledge.md", import.meta.url), "utf8"); // jalur utama (dilacak bundler Vercel)
+  loadLog.push("knowledge.md: ../knowledge.md");
+} catch {
+  knowledgeRaw = readData("knowledge.md");
+}
+const knowledge = (knowledgeRaw || "(Ringkasan belum tersedia.)").replace(/<!--[\s\S]*?-->/g, "");
+
 let index = null;
 try {
-  index = buildIndex(JSON.parse(readData("chunks.json", null) ?? readData("data/chunks.json", "[]")));
+  let chunks;
+  try {
+    chunks = JSON.parse(readFileSync(new URL("../chunks.json", import.meta.url), "utf8")); // jalur utama (dilacak bundler Vercel)
+    loadLog.push("chunks.json: ../chunks.json");
+  } catch {
+    chunks = JSON.parse(readData("chunks.json") ?? readData("data/chunks.json") ?? "[]");
+  }
+  index = buildIndex(chunks);
 } catch (e) {
-  console.error("[chat] gagal memuat data/chunks.json:", e.message);
+  console.error("[chat] gagal memuat chunks.json:", e.message);
 }
 
 function retrieve(query) {
@@ -195,11 +221,12 @@ export default async function handler(req, res) {
   if (req.method === "GET") {
     return res.status(200).json({
       status: "ok",
-      versi: "kasuari-2",
+      versi: "kasuari-3",
       bot: BOT_NAME,
       bukuSaku: knowledge.includes("BAGIAN A"),
       jumlahPasal: index ? index.chunks.length : 0,
       apiKey: Boolean(process.env.GEMINI_API_KEY),
+      file: loadLog,
     });
   }
   if (req.method !== "POST") {
