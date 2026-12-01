@@ -32,14 +32,15 @@ Yang perlu disiapkan: identitas diri (KTP) bagi perorangan, atau akta pendirian/
 Tips: tuliskan informasi yang diminta sejelas mungkin, misalnya judul data, periode, dan wilayahnya, agar dapat diproses lebih cepat.
 
 ## Kanal layanan dan kontak
+- **Alamat kantor**: Kantor Perwakilan Bank Indonesia Provinsi Papua, Jl. Dr. Sam Ratulangi No. 9, Kota Jayapura.
+- **Jam layanan**: Senin–Jumat, pukul 08.00–16.00 WIT.
 - **Formulir online**: bit.ly/LayananInformasiPublik26 (bisa juga dengan memindai QR code di buku saku/kantor). Mengisi formulir permintaan tanpa datang ke kantor.
 - **WhatsApp LIP**: +62 811-4821-496. Ada pesan otomatis berisi alur dan persyaratan; dibalas petugas pada jam kerja.
-- **Datang langsung**: ruang layanan informasi Kantor Perwakilan Bank Indonesia Provinsi Papua, Jl. Dr. Sam Ratulangi No. 9, Kota Jayapura.
-- **Jam layanan**: Senin–Jumat, pukul 08.00–16.00 WIT.
+- **Datang langsung**: ke ruang layanan informasi di alamat kantor di atas, pada jam layanan.
 - **Surat atau surel**: kirim permintaan tertulis ke KPw BI Provinsi Papua.
 - **Contact Center Bank Indonesia**: Bicara 131.
 - **Situs resmi**: www.bi.go.id
-- Alamat surel (email) layanan belum tercantum di sini. Bila ditanya, arahkan pemohon ke WhatsApp LIP atau Bicara 131.
+- Email layanan LIP belum tercantum di sini. Bila ditanya email, arahkan pemohon ke WhatsApp LIP atau Bicara 131.
 
 ## Jangka waktu dan bentuk jawaban (versi buku saku)
 - Paling lambat 10 hari kerja pemohon mendapat jawaban tertulis; dapat diperpanjang 7 hari kerja dengan pemberitahuan tertulis beserta alasannya.
@@ -50,6 +51,7 @@ Tips: tuliskan informasi yang diminta sejelas mungkin, misalnya judul data, peri
 Petugas layanan telah dibekali bahasa isyarat dasar dan standar pelayanan prima. Pemohon juga dapat menyampaikan kebutuhan secara tertulis atau didampingi pendamping.
 
 ## Tanya jawab (buku saku)
+- **Di mana alamat kantornya dan kapan buka?** Kantor Perwakilan Bank Indonesia Provinsi Papua, Jl. Dr. Sam Ratulangi No. 9, Kota Jayapura. Layanan Senin–Jumat, pukul 08.00–16.00 WIT.
 - **Apakah ada biayanya?** Permintaan informasi tidak dipungut biaya. Bila ada biaya penggandaan atau pengiriman salinan, petugas menyampaikannya lebih dulu.
 - **Bisakah diwakilkan?** Bisa, dengan surat kuasa dan salinan identitas pemberi serta penerima kuasa. (Perki 1/2021 Pasal 27 ayat 7: surat kuasa khusus dibubuhi meterai yang cukup.)
 - **Apakah semua data bisa diminta?** Tidak semuanya. Informasi yang dikecualikan, seperti rahasia bank atau data pribadi, tidak dapat diberikan.
