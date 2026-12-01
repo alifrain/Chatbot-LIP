@@ -1,7 +1,7 @@
 {
   "functions": {
     "api/chat.js": {
-      "includeFiles": "knowledge.md",
+      "includeFiles": "{knowledge.md,data/**}",
       "maxDuration": 30
     }
   }
